@@ -7,7 +7,7 @@
 - 결론: `not-needed`
 - 브라우저: Codex in-app browser, 로컬 Vite `http://127.0.0.1:4175/`
 - 확인 뷰포트: 375×812, 640×900, 1280×900
-- 자동 Playwright CLI: `blocked` — targeted 명령은 빌드까지 통과했지만 `/Users/kimhongnyeon/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell` 실행 파일이 없어 2개 테스트가 시작되지 않았습니다. 브라우저는 설치하지 않았습니다.
+- 자동 Playwright CLI: `blocked` — targeted 명령은 빌드까지 통과했지만 `~/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell` 실행 파일이 없어 2개 테스트가 시작되지 않았습니다. 브라우저는 설치하지 않았습니다.
 - VoiceOver·실제 학생: `not run`
 
 ## 실행한 검사
